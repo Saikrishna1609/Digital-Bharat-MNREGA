@@ -1,0 +1,32 @@
+.dashboard-container {
+  background-color: #0b0c10;
+  color: white;
+  min-height: 100vh;
+  padding: 32px;
+  text-align: center;
+}
+
+.dashboard-title {
+  font-size: 32px;
+  font-weight: 600;
+  color: #00ffcc;
+  margin-bottom: 20px;
+}
+
+.selector-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+  margin-bottom: 30px;
+}
+
+.selector-container select {
+  background-color: #1f2833;
+  color: white;
+  border: 1px solid #45a29e;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 16px;
+  margin-left: 8px;
+}

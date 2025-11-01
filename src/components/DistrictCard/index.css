@@ -1,0 +1,21 @@
+.district-card {
+  background-color: #1e1e1e;
+  color: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(255, 255, 255, 0.1);
+  padding: 16px;
+  width: 280px;
+  margin: 12px;
+  transition: transform 0.3s ease;
+}
+
+.district-card:hover {
+  transform: scale(1.05);
+}
+
+.district-name {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 12px;
+  color: #00ffcc;
+}

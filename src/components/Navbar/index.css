@@ -1,0 +1,19 @@
+.navbar {
+  background-color: #1e293b;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  border-bottom: 2px solid #334155;
+}
+
+.navbar-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.navbar-subtitle {
+  font-size: 14px;
+  color: #94a3b8;
+  margin-top: 5px;
+}
